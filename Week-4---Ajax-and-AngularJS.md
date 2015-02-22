@@ -1,4 +1,4 @@
-Week4 - Ajax and AngularJS
+Week 4 - Ajax and AngularJS
 
 The long awaited experiments finally!!! Ajax and AngularJS. This week I officially started my final project through the experiments. I spent few days reasearching on the public api to use for the project. Finally I landed up at Bestbuy api which I found to have a huge database of product information. I tried all my experiments with this api using angularJS ajax requests. My experiments for this week are the following :
 
