@@ -1,3 +1,5 @@
+Week 3   Bootstrap & jQuery
+
 This week I had my hands on Bootstrap & jQuery!! I didn't know that designing a web page will be that easy using Bootstrap. I was really amazed at the styling features that Bootstrap offers for a flawless design. jQuery is equally good through its fast, small, and feature-rich JavaScript library. So this week I explored many of the features in bootstrap & jQuery like:
 
 1. Bootstrap elements - Grid-style, Badge, form-group, glyphicon, progressbar
