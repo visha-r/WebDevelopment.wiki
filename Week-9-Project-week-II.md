@@ -7,6 +7,7 @@ My project is getting more and more interesting as I am working on the core func
 3. Managing user's local reviews
 4. Redirecting user to the appropriate page based on the activity
 5. Following and unfollowing users
+
 Registration form validation : 
 Validating any form before sending it to the database as invalid values might even crash the database. So I am validating the registration form for invalid and blank values for mandatory fields. The validation in this experiment catches errors like choosing the username that already exists in the database, giving passwords that don't match with each other, clearing the mandatory fields after giving some value and entering invalid email address. In case an error occurs an error message is displayed right below the corresponding field. Directives are created to check if the username already exists and the passwords match each other.
 
