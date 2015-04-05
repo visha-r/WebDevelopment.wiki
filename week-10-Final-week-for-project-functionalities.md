@@ -7,6 +7,7 @@ This week I am almost done with all the functionalities I aimed to include in my
 3. Handling duplicate items in cart
 4. Changing user password using angular directive
 5. Making Follow/Unfollow user link dynamic
+
 Store Locator : 
 As users will be more interested in exploring the stores nearby, this experiment aims at finding all stores nearby the given zipcode. As it is not always possible to get stores at the exact location, I am using a range of 10 miles radius. So stores available within 10 miles radius of the given zipcode will be returned.
 
